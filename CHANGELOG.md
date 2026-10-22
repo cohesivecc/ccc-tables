@@ -5,6 +5,14 @@ backward compatible with published `Data` / `Config` blobs unless it says
 otherwise. Entries before 0.6.2 are backfilled from the tag annotations — see
 `git show vX.Y.Z` for detail.
 
+## Unreleased
+
+- Header comment in `ccc-tables.js` slimmed to a pointer at README.md (which
+  already documents usage, config and tokens), so the shipped file carries no
+  HTML examples at all. The source test now forbids `<script` and `<!--` as
+  well as `</script` — together they can stop an inlined script's closing tag
+  from being recognised. No behavior change.
+
 ## 0.7.1 — 2026-10-22
 
 - **Fix:** the header comment in `ccc-tables.js` contained a literal

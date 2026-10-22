@@ -2,32 +2,9 @@
  * ccc-tables v0.7.1 — CMS-data-driven table renderer (Cohesive CCC starter)
  * https://github.com/cohesivecc/ccc-tables
  *
- * Renders semantic table markup from data blobs in the DOM:
- *   <script type="application/json" data-ccc-table="slug">…JSON or TSV…<\/script>
- *   <div ccc-table="slug"></div>   ← mount point
- *
- * Split-field overlay (all optional, override the inline JSON when present):
- *   [data-ccc-table-caption="slug"]                       plain-text caption
- *   [data-ccc-table-footnotes="slug"]                     rich-text footnotes (HTML kept)
- *   <script type="application/json"
- *           data-ccc-table-config="slug">…JSON…<\/script>  config
- *
- * Data field accepts JSON ({…}) or TSV (an Excel/Sheets copy IS TSV — paste as-is).
- * Cell tokens: [check] [xmark] [dollar] [link:url|label] [tip:text|body] [reg:text] [nbsp]
- *   footnote refs: ^N or ^* ^** ^*** ^† ^‡ ^§   ([reg:] = regular-weight span,
- *   [nbsp] = non-breaking space — keeps two short words on one line)
- *
- * Table-level config (all optional): stickyFirstCol, collapsibleGroups,
- *   mobileSwitcher, firstColMax, highlightCol, align, colDividers, maxHeight,
- *   firstColLabels (v0.7: false renders the first column as plain cells
- *   instead of bold row-label headers).
- *   align        per-column text-align, indexed by grid column:
- *                  ["left","center", …]  (unset = inherit the site defaults)
- *   maxHeight    opt-in internal vertical scroll (screen only; the default is
- *                  natural height since v0.6.2): true (= 70vh), 60 (= 60vh),
- *                  or a length ("40rem")
- *   colDividers  grid columns that get a vertical rule on their LEFT edge —
- *                  e.g. [4] to divide two plan groups: {"colDividers":[4]}
+ * Usage, data formats, config keys and cell tokens: see README.md.
+ * No markup in this file — it may be inlined into a page, where HTML
+ * comment/script tags in the source would break the host element.
  */
 (function () {
   'use strict';
