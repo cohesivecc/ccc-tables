@@ -5,6 +5,14 @@ backward compatible with published `Data` / `Config` blobs unless it says
 otherwise. Entries before 0.6.2 are backfilled from the tag annotations — see
 `git show vX.Y.Z` for detail.
 
+## 0.7.1 — 2026-10-22
+
+- **Fix:** the header comment in `ccc-tables.js` contained a literal
+  `</script>`, which closed the host `<script>` element early in Webflow
+  preview and printed the rest of the file onto the page. Both occurrences are
+  now escaped (`<\/script>`); a test guards against reintroducing one. No
+  behavior change.
+
 ## 0.7.0 — 2026-10-01
 
 - **`config.firstColLabels: false` (new)** renders first-column body cells as

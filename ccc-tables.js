@@ -1,16 +1,16 @@
 /*!
- * ccc-tables v0.7.0 — CMS-data-driven table renderer (Cohesive CCC starter)
+ * ccc-tables v0.7.1 — CMS-data-driven table renderer (Cohesive CCC starter)
  * https://github.com/cohesivecc/ccc-tables
  *
  * Renders semantic table markup from data blobs in the DOM:
- *   <script type="application/json" data-ccc-table="slug">…JSON or TSV…</script>
+ *   <script type="application/json" data-ccc-table="slug">…JSON or TSV…<\/script>
  *   <div ccc-table="slug"></div>   ← mount point
  *
  * Split-field overlay (all optional, override the inline JSON when present):
  *   [data-ccc-table-caption="slug"]                       plain-text caption
  *   [data-ccc-table-footnotes="slug"]                     rich-text footnotes (HTML kept)
  *   <script type="application/json"
- *           data-ccc-table-config="slug">…JSON…</script>  config
+ *           data-ccc-table-config="slug">…JSON…<\/script>  config
  *
  * Data field accepts JSON ({…}) or TSV (an Excel/Sheets copy IS TSV — paste as-is).
  * Cell tokens: [check] [xmark] [dollar] [link:url|label] [tip:text|body] [reg:text] [nbsp]
@@ -32,7 +32,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '0.7.0';
+  var VERSION = '0.7.1';
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
